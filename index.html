@@ -1,0 +1,1009 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>シリカ水 比較ガイド 2026</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;500;600;700;800&family=Zen+Maru+Gothic:wght@300;400;500;700&display=swap" rel="stylesheet">
+<style>
+:root {
+  --water-deep: #0a2540;
+  --water-mid: #0e3d6b;
+  --water-blue: #1a8cff;
+  --water-sky: #4db8ff;
+  --water-light: #b3e0ff;
+  --water-pale: #e6f4ff;
+  --water-foam: #f0f9ff;
+  --water-white: #ffffff;
+  --teal: #00b4d8;
+  --teal-dark: #0096b7;
+  --aqua: #48cae4;
+  --mint: #90e0ef;
+  --gold: #e6a817;
+  --gold-soft: #f5d678;
+  --text-primary: #0a2540;
+  --text-secondary: #3d5a80;
+  --text-muted: #7a8fa6;
+  --glass-bg: rgba(255, 255, 255, 0.72);
+  --glass-border: rgba(255, 255, 255, 0.4);
+  --glass-shadow: 0 8px 32px rgba(10, 37, 64, 0.08);
+  --section-gap: 100px;
+  --radius: 20px;
+  --radius-sm: 12px;
+}
+
+* { margin: 0; padding: 0; box-sizing: border-box; }
+
+html { scroll-behavior: smooth; }
+
+body {
+  font-family: 'Zen Maru Gothic', sans-serif;
+  color: var(--text-primary);
+  background: var(--water-foam);
+  overflow-x: hidden;
+  line-height: 1.85;
+  font-weight: 400;
+}
+
+/* ============ SCROLLBAR ============ */
+::-webkit-scrollbar { width: 8px; }
+::-webkit-scrollbar-track { background: var(--water-pale); }
+::-webkit-scrollbar-thumb { background: var(--water-sky); border-radius: 4px; }
+
+/* ============ NAVIGATION ============ */
+nav {
+  position: fixed; top: 0; left: 0; right: 0; z-index: 1000;
+  backdrop-filter: blur(20px) saturate(180%);
+  -webkit-backdrop-filter: blur(20px) saturate(180%);
+  background: rgba(240, 249, 255, 0.8);
+  border-bottom: 1px solid rgba(26, 140, 255, 0.1);
+  transition: all 0.4s ease;
+}
+nav.scrolled {
+  background: rgba(255, 255, 255, 0.92);
+  box-shadow: 0 4px 30px rgba(10, 37, 64, 0.06);
+}
+.nav-inner {
+  max-width: 1200px; margin: 0 auto;
+  padding: 14px 32px;
+  display: flex; align-items: center; justify-content: space-between;
+}
+.nav-logo {
+  display: flex; align-items: center; gap: 10px;
+  font-family: 'Outfit', sans-serif;
+  font-weight: 700; font-size: 1.2rem; color: var(--water-deep);
+  text-decoration: none;
+}
+.nav-logo svg { width: 28px; height: 28px; }
+.nav-links { display: flex; gap: 8px; flex-wrap: wrap; }
+.nav-links a {
+  color: var(--text-secondary);
+  text-decoration: none; font-size: 0.82rem;
+  padding: 6px 14px; border-radius: 20px;
+  transition: all 0.3s ease; font-weight: 500;
+}
+.nav-links a:hover {
+  color: var(--water-blue);
+  background: rgba(26, 140, 255, 0.08);
+}
+
+/* ============ HERO ============ */
+.hero {
+  position: relative;
+  min-height: 100vh;
+  display: flex; align-items: center; justify-content: center;
+  background: linear-gradient(170deg, var(--water-deep) 0%, var(--water-mid) 35%, #1565a8 60%, var(--water-blue) 100%);
+  overflow: hidden;
+}
+.hero-waves {
+  position: absolute; bottom: -2px; left: 0; width: 100%;
+}
+.hero-waves svg { display: block; width: 100%; height: auto; }
+
+.hero-bubbles {
+  position: absolute; inset: 0; overflow: hidden; pointer-events: none;
+}
+.bubble {
+  position: absolute;
+  border-radius: 50%;
+  background: radial-gradient(circle at 30% 30%, rgba(255,255,255,0.2), rgba(255,255,255,0.04));
+  border: 1px solid rgba(255,255,255,0.12);
+  animation: float-up linear infinite;
+}
+@keyframes float-up {
+  0% { transform: translateY(100vh) scale(0.3); opacity: 0; }
+  10% { opacity: 1; }
+  90% { opacity: 0.6; }
+  100% { transform: translateY(-10vh) scale(1); opacity: 0; }
+}
+
+.hero-content {
+  position: relative; z-index: 2;
+  text-align: center; padding: 120px 32px 160px;
+  max-width: 800px;
+}
+.hero-badge {
+  display: inline-flex; align-items: center; gap: 8px;
+  background: rgba(255,255,255,0.12);
+  border: 1px solid rgba(255,255,255,0.2);
+  backdrop-filter: blur(10px);
+  padding: 8px 20px; border-radius: 40px;
+  font-size: 0.82rem; color: rgba(255,255,255,0.9);
+  margin-bottom: 28px;
+  animation: fadeInDown 0.8s ease both;
+}
+.hero-badge::before {
+  content: '💧'; font-size: 1rem;
+}
+.hero h1 {
+  font-family: 'Outfit', sans-serif;
+  font-size: clamp(2.4rem, 6vw, 4.2rem);
+  font-weight: 800; color: #fff;
+  line-height: 1.2; margin-bottom: 20px;
+  letter-spacing: -0.02em;
+  animation: fadeInDown 0.8s 0.15s ease both;
+}
+.hero h1 span {
+  background: linear-gradient(135deg, var(--aqua), var(--mint));
+  -webkit-background-clip: text; -webkit-text-fill-color: transparent;
+  background-clip: text;
+}
+.hero-sub {
+  font-size: clamp(0.95rem, 2vw, 1.15rem);
+  color: rgba(255,255,255,0.75);
+  max-width: 560px; margin: 0 auto 36px;
+  line-height: 1.9;
+  animation: fadeInDown 0.8s 0.3s ease both;
+}
+.hero-cta {
+  display: inline-flex; align-items: center; gap: 8px;
+  background: rgba(255,255,255,0.15);
+  border: 1px solid rgba(255,255,255,0.3);
+  color: #fff; padding: 14px 32px;
+  border-radius: 50px; text-decoration: none;
+  font-weight: 500; font-size: 0.95rem;
+  backdrop-filter: blur(10px);
+  transition: all 0.3s ease;
+  animation: fadeInDown 0.8s 0.45s ease both;
+}
+.hero-cta:hover {
+  background: rgba(255,255,255,0.25);
+  transform: translateY(-2px);
+  box-shadow: 0 10px 30px rgba(0,0,0,0.15);
+}
+
+@keyframes fadeInDown {
+  from { opacity: 0; transform: translateY(-20px); }
+  to { opacity: 1; transform: translateY(0); }
+}
+
+/* ============ SECTIONS ============ */
+.section {
+  max-width: 1100px; margin: 0 auto;
+  padding: var(--section-gap) 32px;
+}
+
+.section-header {
+  text-align: center; margin-bottom: 56px;
+}
+.section-label {
+  display: inline-flex; align-items: center; gap: 6px;
+  font-family: 'Outfit', sans-serif;
+  font-size: 0.78rem; font-weight: 600;
+  text-transform: uppercase; letter-spacing: 0.12em;
+  color: var(--teal); margin-bottom: 14px;
+}
+.section-title {
+  font-family: 'Outfit', sans-serif;
+  font-size: clamp(1.6rem, 4vw, 2.4rem);
+  font-weight: 700; color: var(--water-deep);
+  line-height: 1.3; margin-bottom: 16px;
+}
+.section-desc {
+  color: var(--text-secondary);
+  max-width: 640px; margin: 0 auto;
+  font-size: 0.95rem;
+}
+
+/* ============ CONCLUSION CARD ============ */
+.conclusion-card {
+  background: var(--glass-bg);
+  backdrop-filter: blur(16px);
+  border: 1px solid var(--glass-border);
+  border-radius: var(--radius);
+  padding: 48px;
+  box-shadow: var(--glass-shadow);
+  position: relative; overflow: hidden;
+}
+.conclusion-card::before {
+  content: '';
+  position: absolute; top: 0; left: 0; right: 0; height: 4px;
+  background: linear-gradient(90deg, var(--teal), var(--water-blue), var(--aqua));
+}
+.conclusion-card p {
+  font-size: 1rem; color: var(--text-secondary);
+  margin-bottom: 16px;
+}
+.conclusion-card p:last-child { margin-bottom: 0; }
+.conclusion-card strong { color: var(--water-deep); }
+
+/* ============ RANKING ============ */
+.ranking-list { display: flex; flex-direction: column; gap: 24px; }
+
+.rank-card {
+  display: flex; gap: 28px; align-items: flex-start;
+  background: var(--glass-bg);
+  backdrop-filter: blur(16px);
+  border: 1px solid var(--glass-border);
+  border-radius: var(--radius);
+  padding: 36px;
+  box-shadow: var(--glass-shadow);
+  position: relative; overflow: hidden;
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+.rank-card:hover {
+  transform: translateY(-4px);
+  box-shadow: 0 16px 48px rgba(10, 37, 64, 0.1);
+}
+
+.rank-number {
+  flex-shrink: 0;
+  width: 56px; height: 56px;
+  border-radius: 16px;
+  display: flex; align-items: center; justify-content: center;
+  font-family: 'Outfit', sans-serif;
+  font-weight: 800; font-size: 1.4rem; color: #fff;
+}
+.rank-card:nth-child(1) .rank-number { background: linear-gradient(135deg, #e6a817, #f5d678); }
+.rank-card:nth-child(2) .rank-number { background: linear-gradient(135deg, #8a9bae, #c0c9d4); }
+.rank-card:nth-child(3) .rank-number { background: linear-gradient(135deg, #b8734e, #d4a574); }
+.rank-card:nth-child(4) .rank-number { background: linear-gradient(135deg, var(--teal), var(--aqua)); }
+.rank-card:nth-child(5) .rank-number { background: linear-gradient(135deg, var(--water-blue), var(--water-sky)); }
+
+.rank-body { flex: 1; }
+.rank-name {
+  font-family: 'Outfit', sans-serif;
+  font-weight: 700; font-size: 1.3rem;
+  color: var(--water-deep); margin-bottom: 6px;
+}
+.rank-stats {
+  display: flex; flex-wrap: wrap; gap: 12px;
+  margin-bottom: 12px;
+}
+.rank-stat {
+  display: inline-flex; align-items: center; gap: 4px;
+  background: var(--water-pale);
+  padding: 4px 12px; border-radius: 20px;
+  font-size: 0.78rem; color: var(--water-mid);
+  font-weight: 500;
+}
+.rank-desc {
+  font-size: 0.92rem; color: var(--text-secondary);
+  line-height: 1.8;
+}
+.rank-target {
+  display: inline-block; margin-top: 10px;
+  background: linear-gradient(135deg, rgba(0,180,216,0.08), rgba(26,140,255,0.08));
+  border: 1px solid rgba(0,180,216,0.15);
+  padding: 8px 16px; border-radius: var(--radius-sm);
+  font-size: 0.85rem; color: var(--teal-dark);
+  font-weight: 500;
+}
+
+/* ============ COMPARISON TABLE ============ */
+.table-wrapper {
+  overflow-x: auto; -webkit-overflow-scrolling: touch;
+  border-radius: var(--radius);
+  box-shadow: var(--glass-shadow);
+  background: #fff;
+  border: 1px solid rgba(26,140,255,0.08);
+}
+.table-wrapper table {
+  width: 100%; border-collapse: collapse;
+  min-width: 900px; font-size: 0.85rem;
+}
+.table-wrapper thead {
+  background: linear-gradient(135deg, var(--water-deep), var(--water-mid));
+}
+.table-wrapper th {
+  padding: 16px 14px; text-align: left;
+  color: #fff; font-weight: 600; font-size: 0.8rem;
+  letter-spacing: 0.03em;
+  white-space: nowrap;
+  border-bottom: none;
+}
+.table-wrapper td {
+  padding: 14px; border-bottom: 1px solid rgba(26,140,255,0.06);
+  vertical-align: top; color: var(--text-secondary);
+}
+.table-wrapper tbody tr { transition: background 0.2s; }
+.table-wrapper tbody tr:hover { background: var(--water-foam); }
+.table-wrapper tbody tr:nth-child(even) { background: rgba(240,249,255,0.4); }
+.table-wrapper tbody tr:nth-child(even):hover { background: var(--water-foam); }
+
+.product-name {
+  font-weight: 700; color: var(--water-deep);
+  white-space: nowrap;
+}
+.price-highlight {
+  font-weight: 700; color: var(--teal-dark);
+}
+.text-muted-sm { color: var(--text-muted); font-size: 0.78rem; }
+
+/* ============ EVALUATION CARDS ============ */
+.eval-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(320px, 1fr));
+  gap: 24px;
+}
+.eval-card {
+  background: var(--glass-bg);
+  backdrop-filter: blur(16px);
+  border: 1px solid var(--glass-border);
+  border-radius: var(--radius);
+  padding: 32px;
+  box-shadow: var(--glass-shadow);
+  transition: transform 0.3s ease;
+}
+.eval-card:hover { transform: translateY(-3px); }
+.eval-icon {
+  width: 48px; height: 48px;
+  border-radius: 14px;
+  display: flex; align-items: center; justify-content: center;
+  font-size: 1.4rem; margin-bottom: 16px;
+}
+.eval-card:nth-child(1) .eval-icon { background: linear-gradient(135deg, #dbeafe, #bfdbfe); }
+.eval-card:nth-child(2) .eval-icon { background: linear-gradient(135deg, #d1fae5, #a7f3d0); }
+.eval-card:nth-child(3) .eval-icon { background: linear-gradient(135deg, #fef3c7, #fde68a); }
+.eval-card:nth-child(4) .eval-icon { background: linear-gradient(135deg, #ede9fe, #ddd6fe); }
+.eval-card h3 {
+  font-family: 'Outfit', sans-serif;
+  font-weight: 700; font-size: 1.1rem;
+  color: var(--water-deep); margin-bottom: 10px;
+}
+.eval-card p {
+  font-size: 0.9rem; color: var(--text-secondary);
+  line-height: 1.8;
+}
+
+/* ============ TYPE RECOMMENDATIONS ============ */
+.type-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+  gap: 20px;
+}
+.type-card {
+  background: var(--glass-bg);
+  backdrop-filter: blur(16px);
+  border: 1px solid var(--glass-border);
+  border-radius: var(--radius);
+  padding: 28px;
+  box-shadow: var(--glass-shadow);
+  position: relative; overflow: hidden;
+  transition: transform 0.3s ease;
+}
+.type-card:hover { transform: translateY(-3px); }
+.type-card::after {
+  content: '';
+  position: absolute; top: 0; left: 0; right: 0; height: 3px;
+}
+.type-card:nth-child(1)::after { background: linear-gradient(90deg, #1a8cff, #4db8ff); }
+.type-card:nth-child(2)::after { background: linear-gradient(90deg, #10b981, #6ee7b7); }
+.type-card:nth-child(3)::after { background: linear-gradient(90deg, #f59e0b, #fcd34d); }
+.type-card:nth-child(4)::after { background: linear-gradient(90deg, #ec4899, #f9a8d4); }
+.type-card:nth-child(5)::after { background: linear-gradient(90deg, #8b5cf6, #c4b5fd); }
+.type-card:nth-child(6)::after { background: linear-gradient(90deg, #14b8a6, #5eead4); }
+
+.type-emoji { font-size: 1.8rem; margin-bottom: 12px; }
+.type-label {
+  font-family: 'Outfit', sans-serif;
+  font-weight: 700; font-size: 1rem;
+  color: var(--water-deep); margin-bottom: 8px;
+}
+.type-pick {
+  display: inline-block;
+  background: var(--water-pale);
+  padding: 4px 12px; border-radius: 8px;
+  font-weight: 700; font-size: 0.85rem;
+  color: var(--water-blue); margin-bottom: 8px;
+}
+.type-runner {
+  font-size: 0.82rem; color: var(--text-muted);
+  margin-bottom: 8px;
+}
+.type-reason {
+  font-size: 0.85rem; color: var(--text-secondary);
+  line-height: 1.7;
+}
+
+/* ============ CAUTION / EVIDENCE ============ */
+.caution-section {
+  background: linear-gradient(170deg, var(--water-deep) 0%, #0c3157 100%);
+  padding: 80px 32px;
+  margin: var(--section-gap) 0;
+}
+.caution-inner {
+  max-width: 1100px; margin: 0 auto;
+}
+.caution-section .section-label { color: var(--aqua); }
+.caution-section .section-title { color: #fff; }
+.caution-section .section-desc { color: rgba(255,255,255,0.65); }
+
+.evidence-list { display: flex; flex-direction: column; gap: 16px; margin-top: 40px; }
+.evidence-item {
+  background: rgba(255,255,255,0.06);
+  border: 1px solid rgba(255,255,255,0.1);
+  border-radius: var(--radius);
+  padding: 28px;
+  backdrop-filter: blur(8px);
+}
+.evidence-claim {
+  font-weight: 700; color: #fff; font-size: 1.05rem;
+  margin-bottom: 4px;
+}
+.evidence-strength {
+  display: inline-block;
+  padding: 2px 10px; border-radius: 12px;
+  font-size: 0.72rem; font-weight: 600;
+  text-transform: uppercase; letter-spacing: 0.08em;
+  margin-bottom: 10px;
+}
+.strength-weak { background: rgba(239,68,68,0.2); color: #fca5a5; }
+.strength-mid { background: rgba(245,158,11,0.2); color: #fcd34d; }
+.evidence-detail {
+  font-size: 0.9rem; color: rgba(255,255,255,0.6);
+  line-height: 1.8;
+}
+
+/* ============ PERSONAL PICK ============ */
+.personal-section {
+  background: linear-gradient(135deg, rgba(0,180,216,0.04), rgba(26,140,255,0.06));
+  border: 1px solid rgba(0,180,216,0.12);
+  border-radius: var(--radius);
+  padding: 48px;
+  position: relative; overflow: hidden;
+}
+.personal-section::before {
+  content: '';
+  position: absolute; top: -60px; right: -60px;
+  width: 200px; height: 200px;
+  background: radial-gradient(circle, rgba(0,180,216,0.08), transparent 70%);
+  border-radius: 50%;
+}
+.personal-quote {
+  font-size: 1.5rem; color: var(--teal);
+  margin-bottom: 20px; opacity: 0.3;
+  font-family: 'Outfit', sans-serif;
+}
+.personal-section h3 {
+  font-family: 'Outfit', sans-serif;
+  font-weight: 700; font-size: 1.3rem;
+  color: var(--water-deep); margin-bottom: 16px;
+}
+.personal-section p {
+  font-size: 0.95rem; color: var(--text-secondary);
+  margin-bottom: 14px; line-height: 1.9;
+}
+
+/* ============ TABLE NOTES ============ */
+.table-notes {
+  margin-top: 16px; padding: 20px 24px;
+  background: rgba(26,140,255,0.04);
+  border-radius: var(--radius-sm);
+  border-left: 3px solid var(--water-sky);
+}
+.table-notes p {
+  font-size: 0.82rem; color: var(--text-muted);
+  margin-bottom: 6px; line-height: 1.7;
+}
+.table-notes p:last-child { margin-bottom: 0; }
+
+/* ============ FOOTER ============ */
+footer {
+  background: var(--water-deep);
+  padding: 48px 32px;
+  text-align: center;
+}
+footer p {
+  color: rgba(255,255,255,0.4);
+  font-size: 0.82rem;
+}
+
+/* ============ SCROLL ANIMATIONS ============ */
+.reveal {
+  opacity: 0; transform: translateY(30px);
+  transition: opacity 0.7s ease, transform 0.7s ease;
+}
+.reveal.visible {
+  opacity: 1; transform: translateY(0);
+}
+
+/* ============ RESPONSIVE ============ */
+@media (max-width: 768px) {
+  .nav-links { display: none; }
+  .section { padding: 60px 20px; }
+  .conclusion-card { padding: 28px 24px; }
+  .rank-card { flex-direction: column; gap: 16px; padding: 24px; }
+  .rank-number { width: 44px; height: 44px; font-size: 1.1rem; border-radius: 12px; }
+  .eval-grid { grid-template-columns: 1fr; }
+  .type-grid { grid-template-columns: 1fr; }
+  .caution-section { padding: 60px 20px; }
+  .personal-section { padding: 28px 24px; }
+  .hero-content { padding: 100px 24px 140px; }
+  .section-gap { --section-gap: 60px; }
+}
+</style>
+</head>
+<body>
+
+<!-- Navigation -->
+<nav id="mainNav">
+  <div class="nav-inner">
+    <a href="#" class="nav-logo">
+      <svg viewBox="0 0 28 28" fill="none" xmlns="http://www.w3.org/2000/svg">
+        <circle cx="14" cy="14" r="13" stroke="#1a8cff" stroke-width="2" fill="none"/>
+        <path d="M14 6C14 6 8 14 8 18a6 6 0 0012 0c0-4-6-12-6-12z" fill="#1a8cff" opacity="0.8"/>
+        <path d="M14 6C14 6 10 12 10 16a4 4 0 008 0c0-4-4-10-4-10z" fill="#4db8ff" opacity="0.6"/>
+      </svg>
+      Silica Water Guide
+    </a>
+    <div class="nav-links">
+      <a href="#ranking">ランキング</a>
+      <a href="#comparison">比較表</a>
+      <a href="#evaluation">評価</a>
+      <a href="#types">タイプ別</a>
+      <a href="#evidence">エビデンス</a>
+      <a href="#mypick">私ならこう選ぶ</a>
+    </div>
+  </div>
+</nav>
+
+<!-- Hero -->
+<section class="hero">
+  <div class="hero-bubbles" id="bubbles"></div>
+  <div class="hero-content">
+    <div class="hero-badge">2026年4月 最新調査</div>
+    <h1>日本国内で買える<br><span>シリカ水</span>の比較調査</h1>
+    <p class="hero-sub">シリカ量・価格・安全性・飲みやすさ・買いやすさ——<br>11商品を徹底比較し、あなたに合う1本を見つけます</p>
+    <a href="#ranking" class="hero-cta">TOP5を見る ↓</a>
+  </div>
+  <div class="hero-waves">
+    <svg viewBox="0 0 1440 200" xmlns="http://www.w3.org/2000/svg">
+      <path fill="var(--water-foam)" fill-opacity="0.3" d="M0,96L48,90.7C96,85,192,75,288,90.7C384,107,480,149,576,154.7C672,160,768,128,864,117.3C960,107,1056,117,1152,128C1248,139,1344,149,1392,154.7L1440,160L1440,200L1392,200C1344,200,1248,200,1152,200C1056,200,960,200,864,200C768,200,672,200,576,200C480,200,384,200,288,200C192,200,96,200,48,200L0,200Z"/>
+      <path fill="var(--water-foam)" fill-opacity="0.6" d="M0,128L48,138.7C96,149,192,171,288,165.3C384,160,480,128,576,122.7C672,117,768,139,864,149.3C960,160,1056,160,1152,149.3C1248,139,1344,117,1392,106.7L1440,96L1440,200L1392,200C1344,200,1248,200,1152,200C1056,200,960,200,864,200C768,200,672,200,576,200C480,200,384,200,288,200C192,200,96,200,48,200L0,200Z"/>
+      <path fill="var(--water-foam)" d="M0,160L48,165.3C96,171,192,181,288,181.3C384,181,480,171,576,165.3C672,160,768,160,864,165.3C960,171,1056,181,1152,176C1248,171,1344,149,1392,138.7L1440,128L1440,200L1392,200C1344,200,1248,200,1152,200C1056,200,960,200,864,200C768,200,672,200,576,200C480,200,384,200,288,200C192,200,96,200,48,200L0,200Z"/>
+    </svg>
+  </div>
+</section>
+
+<!-- Conclusion -->
+<section class="section" id="conclusion">
+  <div class="section-header reveal">
+    <div class="section-label">Overview</div>
+    <h2 class="section-title">結論</h2>
+  </div>
+  <div class="conclusion-card reveal">
+    <p>今回の比較では、「のむシリカ」と「霧島天然水 のむシリカ」は同一商品として扱い、合計<strong>11商品</strong>を比較しました。</p>
+    <p>日常的に飲む水としては、シリカ量の多さだけで決めるより、<strong>価格、飲みやすさ、公開されている品質管理情報、買いやすさ</strong>を重視したほうが合理的です。</p>
+    <p>とくに「美容によい」「髪や爪によい」といった訴求は、シリカ入りの飲料水そのもので強く裏づけられているわけではなく、主に観察研究やサプリ形態の小規模試験が根拠なので、<strong>「高シリカ＝ベスト」とは言い切れません</strong>。</p>
+  </div>
+</section>
+
+<!-- Ranking TOP5 -->
+<section class="section" id="ranking">
+  <div class="section-header reveal">
+    <div class="section-label">🏆 Ranking</div>
+    <h2 class="section-title">総合おすすめ TOP 5</h2>
+    <p class="section-desc">シリカ量・価格・安全性・飲みやすさ・買いやすさを総合的に評価</p>
+  </div>
+  <div class="ranking-list">
+
+    <div class="rank-card reveal">
+      <div class="rank-number">1</div>
+      <div class="rank-body">
+        <div class="rank-name">イクスウォーター</div>
+        <div class="rank-stats">
+          <span class="rank-stat">シリカ 91mg/L</span>
+          <span class="rank-stat">硬度 40mg/L</span>
+          <span class="rank-stat">pH 6.8</span>
+          <span class="rank-stat">💰 約¥84/500ml</span>
+        </div>
+        <p class="rank-desc">555ml×24本が2,226円。外部検査機関名の明示、PFAS適合、水質・放射性物質検査の情報も比較的はっきりしています。</p>
+        <div class="rank-target">👤 毎日飲む前提で、シリカ量・値段・安全性のバランスを最優先したい人</div>
+      </div>
+    </div>
+
+    <div class="rank-card reveal">
+      <div class="rank-number">2</div>
+      <div class="rank-body">
+        <div class="rank-name">美陽堂 ミネラルウォーター</div>
+        <div class="rank-stats">
+          <span class="rank-stat">シリカ 50mg/L以上</span>
+          <span class="rank-stat">硬度 50以下</span>
+          <span class="rank-stat">pH 7.2–7.3</span>
+          <span class="rank-stat">💰 約¥57/500ml</span>
+        </div>
+        <p class="rank-desc">500ml×42本が2,380円。非加熱処理、3層フィルターとUV、44項目水質検査、PFAS/PFOA検査まで公開。</p>
+        <div class="rank-target">👤 大量消費する日常水として、コスパと公開品質情報を重視したい人</div>
+      </div>
+    </div>
+
+    <div class="rank-card reveal">
+      <div class="rank-number">3</div>
+      <div class="rank-body">
+        <div class="rank-name">Silica117</div>
+        <div class="rank-stats">
+          <span class="rank-stat">シリカ 120mg/L</span>
+          <span class="rank-stat">硬度 15mg/L</span>
+          <span class="rank-stat">pH 7.98</span>
+          <span class="rank-stat">💰 約¥162/500ml</span>
+        </div>
+        <p class="rank-desc">500ml×24本が3,888円。5段階のフィルタリング、123℃加熱殺菌、UV殺菌、ロット検査など品質管理情報も厚い。</p>
+        <div class="rank-target">👤 シリカ量を最優先しつつ、公開品質情報もできるだけ重視したい人</div>
+      </div>
+    </div>
+
+    <div class="rank-card reveal">
+      <div class="rank-number">4</div>
+      <div class="rank-body">
+        <div class="rank-name">日田天領水</div>
+        <div class="rank-stats">
+          <span class="rank-stat">シリカ 約90mg/L</span>
+          <span class="rank-stat">硬度 約32</span>
+          <span class="rank-stat">pH 約8.3</span>
+          <span class="rank-stat">💰 ¥176/500ml</span>
+        </div>
+        <p class="rank-desc">500ml×24本で4,224円。弱アルカリ性で飲みやすく、長年のブランド継続と公式情報の厚みがあります。</p>
+        <div class="rank-target">👤 価格よりもブランド実績とバランスの良い高シリカ水を重視したい人</div>
+      </div>
+    </div>
+
+    <div class="rank-card reveal">
+      <div class="rank-number">5</div>
+      <div class="rank-body">
+        <div class="rank-name">シリカシリカ</div>
+        <div class="rank-stats">
+          <span class="rank-stat">シリカ 72mg/L以上</span>
+          <span class="rank-stat">硬度 約28</span>
+          <span class="rank-stat">💰 約¥161/500ml</span>
+        </div>
+        <p class="rank-desc">500ml×24本で3,860円。レビュー数が多く、「やわらかい」「クセがない」「続けやすい」という声が目立ちます。公式では電話・メールでいつでも解約可。</p>
+        <div class="rank-target">👤 味のやさしさと、定期の気軽さを重視したい人</div>
+      </div>
+    </div>
+
+  </div>
+
+  <div class="table-notes reveal" style="margin-top: 32px;">
+    <p><strong>補足：</strong>のむシリカはシリカ97mg/Lで非常に強い候補ですが、今回アクセスできた公開情報ではpHの明示が確認しづらく、また公式LPには12回配送・途中解約不可の年払いコースもあったため、TOP5外としました。「シリカ量と知名度を重視するなら有力」です。</p>
+  </div>
+</section>
+
+<!-- Comparison Table -->
+<section class="section" id="comparison">
+  <div class="section-header reveal">
+    <div class="section-label">📊 Data</div>
+    <h2 class="section-title">全商品 比較表</h2>
+    <p class="section-desc">2026年4月27日時点の代表販売ページの表示価格で比較</p>
+  </div>
+
+  <div class="table-wrapper reveal">
+    <table>
+      <thead>
+        <tr>
+          <th>商品</th>
+          <th>シリカ mg/L</th>
+          <th>硬度</th>
+          <th>pH</th>
+          <th>採水地</th>
+          <th>価格</th>
+          <th>500ml換算</th>
+          <th>定期購入</th>
+        </tr>
+      </thead>
+      <tbody>
+        <tr>
+          <td class="product-name">のむシリカ</td>
+          <td>97</td><td>130</td><td>未公表</td>
+          <td>宮崎、霧島連山系</td>
+          <td>¥3,980 / 500ml×24本</td>
+          <td class="price-highlight">約¥166</td>
+          <td class="text-muted-sm">楽天定期あり。公式LP年払いコースは12回配送後に自動更新・途中解約不可</td>
+        </tr>
+        <tr>
+          <td class="product-name">シリカシリカ</td>
+          <td>72以上</td><td>約28</td><td>未公表</td>
+          <td>大分県玖珠</td>
+          <td>¥3,860 / 500ml×24本</td>
+          <td class="price-highlight">約¥161</td>
+          <td class="text-muted-sm">電話・メールでいつでも解約可</td>
+        </tr>
+        <tr>
+          <td class="product-name">FIJI Water</td>
+          <td>93</td><td>106</td><td>7.7</td>
+          <td>フィジー、ビチレブ島</td>
+          <td>¥6,303 / 500ml×24本</td>
+          <td class="price-highlight">約¥263</td>
+          <td class="text-muted-sm">日本国内ECは都度購入中心</td>
+        </tr>
+        <tr>
+          <td class="product-name">イクスウォーター</td>
+          <td>91</td><td>40</td><td>6.8</td>
+          <td>鹿児島県志布志市</td>
+          <td>¥2,226 / 555ml×24本</td>
+          <td class="price-highlight">約¥84</td>
+          <td class="text-muted-sm">定期購入の明示なし</td>
+        </tr>
+        <tr>
+          <td class="product-name">美陽堂</td>
+          <td>50以上</td><td>50以下</td><td>7.2–7.3</td>
+          <td>熊本県菊池市、阿蘇由来</td>
+          <td>¥2,380 / 500ml×42本</td>
+          <td class="price-highlight">約¥57</td>
+          <td class="text-muted-sm">定期購入の明示なし</td>
+        </tr>
+        <tr>
+          <td class="product-name">財宝 温泉水</td>
+          <td>未公表</td><td>4.0</td><td>8.9</td>
+          <td>鹿児島産天然水</td>
+          <td>¥3,140 / 500ml×25本</td>
+          <td class="price-highlight">約¥126</td>
+          <td class="text-muted-sm">定期購入の明示なし</td>
+        </tr>
+        <tr>
+          <td class="product-name">日田天領水</td>
+          <td>約90</td><td>約32</td><td>約8.3</td>
+          <td>大分県日田市</td>
+          <td>¥4,224 / 500ml×24本</td>
+          <td class="price-highlight">¥176</td>
+          <td class="text-muted-sm">都度購入中心</td>
+        </tr>
+        <tr>
+          <td class="product-name">いろはす</td>
+          <td>未公表</td><td>軟水</td><td>中性</td>
+          <td>全国各地の名水地</td>
+          <td>¥2,166 / 540ml×24本</td>
+          <td class="price-highlight">約¥84</td>
+          <td class="text-muted-sm">定期購入の明示なし</td>
+        </tr>
+        <tr>
+          <td class="product-name">温泉水99</td>
+          <td>未公表</td><td>1.7</td><td>9.5–9.9</td>
+          <td>鹿児島県垂水温泉</td>
+          <td>¥5,666 / 500ml×30本</td>
+          <td class="price-highlight">約¥189</td>
+          <td class="text-muted-sm">公式定期あり（毎月1回・2回・隔月）</td>
+        </tr>
+        <tr>
+          <td class="product-name">白川水源水</td>
+          <td>61</td><td>84</td><td>7.2</td>
+          <td>熊本県南阿蘇村</td>
+          <td>¥4,093 / 500ml×24本</td>
+          <td class="price-highlight">約¥171</td>
+          <td class="text-muted-sm">公式に月1回の定期継続購入あり</td>
+        </tr>
+        <tr>
+          <td class="product-name">Silica117</td>
+          <td>120</td><td>15</td><td>7.98</td>
+          <td>鹿児島県霧島市</td>
+          <td>¥3,888 / 500ml×24本</td>
+          <td class="price-highlight">¥162</td>
+          <td class="text-muted-sm">公式定期あり（10%OFF）</td>
+        </tr>
+      </tbody>
+    </table>
+  </div>
+
+  <div class="table-notes reveal">
+    <p>※ 日田天領水とシリカシリカの硬度は、公開されているCa・Mg値からの概算です。</p>
+    <p>※ 財宝は第三者記事で30.5mg/L表記の例がありますが、公式での裏取りができなかったため「未公表」扱い。</p>
+    <p>※ いろはすは採水地ごとに成分が変わるため、固定のシリカ水比較には向きません。</p>
+  </div>
+</section>
+
+<!-- Evaluation -->
+<section class="section" id="evaluation">
+  <div class="section-header reveal">
+    <div class="section-label">📈 Analysis</div>
+    <h2 class="section-title">4つの軸で見る評価</h2>
+    <p class="section-desc">シリカ量だけでなく、価格・飲みやすさ・安全性を多角的に分析</p>
+  </div>
+
+  <div class="eval-grid">
+    <div class="eval-card reveal">
+      <div class="eval-icon">💎</div>
+      <h3>シリカ量</h3>
+      <p><strong>Silica117（120mg/L）</strong>が最上位、次いでのむシリカ（97mg/L）、FIJI Water（93mg/L）、イクスウォーター（91mg/L）、日田天領水（約90mg/L）が続きます。ただし、日常使いの満足度はここで逆転します。</p>
+    </div>
+
+    <div class="eval-card reveal">
+      <div class="eval-icon">💰</div>
+      <h3>価格</h3>
+      <p>最も強かったのは<strong>美陽堂（約57円/500ml）</strong>、次いで<strong>イクスウォーター（約84円/500ml）</strong>。反対に、FIJI Water、温泉水99、日田天領水は日常水としてはコストが重めです。毎日飲むなら月・年単位で価格差は大きく効きます。</p>
+    </div>
+
+    <div class="eval-card reveal">
+      <div class="eval-icon">🥤</div>
+      <h3>飲みやすさ</h3>
+      <p>一般に硬度の低い製品が優勢。<strong>温泉水99（硬度1.7）、財宝（4.0）、Silica117（15）</strong>は「まろやか」「やわらかい」評価を得やすく、のむシリカ（130）やFIJI（106）はややミネラル感が増えますが「飲みにくい」ほどではありません。</p>
+    </div>
+
+    <div class="eval-card reveal">
+      <div class="eval-icon">🛡️</div>
+      <h3>安全性・品質情報</h3>
+      <p>特に強かったのは<strong>美陽堂</strong>（44項目検査+PFAS/PFOA）、<strong>温泉水99</strong>（公的機関による毎日検査）、<strong>白川水源水</strong>（0.2μmフィルター+クリーンルーム）、<strong>Silica117</strong>（5段階フィルター+加熱殺菌）、<strong>イクスウォーター</strong>（外部機関名+PFAS適合）。</p>
+    </div>
+  </div>
+</section>
+
+<!-- Type-based Recommendations -->
+<section class="section" id="types">
+  <div class="section-header reveal">
+    <div class="section-label">🎯 For You</div>
+    <h2 class="section-title">タイプ別おすすめ</h2>
+    <p class="section-desc">あなたの優先事項に合わせた最適な1本を提案</p>
+  </div>
+
+  <div class="type-grid">
+    <div class="type-card reveal">
+      <div class="type-emoji">⚡</div>
+      <div class="type-label">とにかくシリカ量重視</div>
+      <div class="type-pick">Silica117</div>
+      <p class="type-runner">次点：のむシリカ、日田天領水、イクスウォーター</p>
+      <p class="type-reason">120mg/Lで今回比較の最上位。のむシリカ97mg/L、日田約90mg/L、イクス91mg/Lも高水準。</p>
+    </div>
+
+    <div class="type-card reveal">
+      <div class="type-emoji">🪙</div>
+      <div class="type-label">毎日飲むコスパ重視</div>
+      <div class="type-pick">美陽堂 ミネラルウォーター</div>
+      <p class="type-runner">次点：イクスウォーター</p>
+      <p class="type-reason">約57円/500mlは圧倒的。シリカ量も明示され、安全情報も厚い。イクスも約84円で高バランス。</p>
+    </div>
+
+    <div class="type-card reveal">
+      <div class="type-emoji">✨</div>
+      <div class="type-label">味の飲みやすさ重視</div>
+      <div class="type-pick">温泉水99</div>
+      <p class="type-runner">次点：財宝、美陽堂、Silica117</p>
+      <p class="type-reason">硬度1.7の超軟水でまろやか。財宝（4.0）、Silica117（15）も軟水〜超軟水で飲みやすい。</p>
+    </div>
+
+    <div class="type-card reveal">
+      <div class="type-emoji">💄</div>
+      <div class="type-label">美容目的で選びたい人向け</div>
+      <div class="type-pick">Silica117</div>
+      <p class="type-runner">次点：のむシリカ、日田天領水</p>
+      <p class="type-reason">「美容効果が強く証明されている」ではなく、シリカ量が多く続けやすいという意味での推薦。証拠の強さは弱〜中。</p>
+    </div>
+
+    <div class="type-card reveal">
+      <div class="type-emoji">🚫</div>
+      <div class="type-label">定期購入したくない人向け</div>
+      <div class="type-pick">美陽堂 ミネラルウォーター</div>
+      <p class="type-runner">次点：日田天領水、白川水源水、いろはす</p>
+      <p class="type-reason">都度購入で完結しやすく、定期条件を読まずに買いやすい。のむシリカは一部年払い縛りがあるため注意。</p>
+    </div>
+
+    <div class="type-card reveal">
+      <div class="type-emoji">🛒</div>
+      <div class="type-label">買いやすさ重視</div>
+      <div class="type-pick">いろはす 天然水</div>
+      <p class="type-runner">次点：美陽堂、のむシリカ、FIJI Water</p>
+      <p class="type-reason">入手容易性ではいろはすが最有力。ただしシリカ水目的なら優先順位は下がります。</p>
+    </div>
+  </div>
+</section>
+
+<!-- Evidence / Caution -->
+<section class="caution-section" id="evidence">
+  <div class="caution-inner">
+    <div class="section-header reveal">
+      <div class="section-label">⚠️ Evidence Check</div>
+      <h2 class="section-title">健康効果のエビデンス</h2>
+      <p class="section-desc">「何となく良さそう」と「臨床的に確からしい」の差は大きい。EFSAの資料では通常の食事由来のシリコン摂取は1日20〜50mg程度と見積もられていますが、推奨量（RDA）も上限量（UL）も設定されていません。</p>
+    </div>
+
+    <div class="evidence-list">
+      <div class="evidence-item reveal">
+        <div class="evidence-claim">「骨に良い」</div>
+        <span class="evidence-strength strength-mid">弱〜中</span>
+        <p class="evidence-detail">食事性シリコン摂取量が骨密度と正の関連を示した観察研究はあるが、因果関係を直接示す強い介入試験ではない。しかも「シリカ水」ではなく食事全体のシリコン摂取の研究。</p>
+      </div>
+
+      <div class="evidence-item reveal">
+        <div class="evidence-claim">「髪や爪に良い」</div>
+        <span class="evidence-strength strength-weak">弱</span>
+        <p class="evidence-detail">オルトケイ酸などサプリ形態の小規模ランダム化試験で一部改善が報告されているが、ボトル入りシリカ水そのものの強い臨床証拠ではない。</p>
+      </div>
+
+      <div class="evidence-item reveal">
+        <div class="evidence-claim">「美容に良い / 肌に良い」</div>
+        <span class="evidence-strength strength-weak">弱</span>
+        <p class="evidence-detail">皮膚・コラーゲンとの機序仮説や小規模試験はあるが、レビューでも臨床研究はまだ不足とされている。飲料水としての直接効果を断定するのは早い。</p>
+      </div>
+
+      <div class="evidence-item reveal">
+        <div class="evidence-claim">「デトックス、疲労回復、抗酸化、若返り」</div>
+        <span class="evidence-strength strength-weak">かなり弱い</span>
+        <p class="evidence-detail">製品ページの訴求でよく見るが、一般のシリカ水を飲む行為について強い臨床エビデンスは見当たらない。日常用飲料水の比較軸としては優先順位を下げるべき。</p>
+      </div>
+    </div>
+
+    <div class="table-notes reveal" style="margin-top: 32px; border-left-color: var(--aqua); background: rgba(255,255,255,0.04);">
+      <p style="color: rgba(255,255,255,0.6);">実際の選び方としては、<strong style="color: var(--aqua);">安全性・検査体制 → 飲みやすさ → 500ml換算価格 → シリカ量</strong> の順で見るほうが、日常用の水としては失敗しにくいです。</p>
+    </div>
+  </div>
+</section>
+
+<!-- Personal Pick -->
+<section class="section" id="mypick">
+  <div class="section-header reveal">
+    <div class="section-label">💭 My Pick</div>
+    <h2 class="section-title">私ならこう選ぶ</h2>
+  </div>
+
+  <div class="personal-section reveal">
+    <div class="personal-quote">❝</div>
+    <h3>まずは イクスウォーター を買います</h3>
+    <p>理由はシンプルで、<strong>シリカ91mg/L</strong>と十分高く、<strong>500ml換算約84円</strong>で毎日続けやすく、しかも外部試験機関名が明示され、PFAS適合、放射性物質不検出まで確認できたからです。公式・楽天・Amazonの導線も揃っていて、試し買いもしやすい。<strong>「日常的に飲む水」としての弱点が最も少ない</strong>と判断しました。</p>
+
+    <h3 style="margin-top: 28px;">月の水代をもっと下げたいなら</h3>
+    <p>次は<strong>美陽堂 ミネラルウォーター</strong>です。シリカ量は50mg/L以上と中〜高水準ですが、500ml換算約57円は非常に強く、44項目検査やPFAS検査まで公開しているので、「高すぎるシリカ水を買う必要あるかな？」と感じる人には最も現実的です。</p>
+
+    <h3 style="margin-top: 28px;">多少高くてもシリカ量を優先したいなら</h3>
+    <p><strong>Silica117</strong>を選びます。120mg/Lは比較対象中で最も高く、しかも品質管理の公開がかなり細かいからです。のむシリカも非常に有力ですが、今回の調査では、公開情報の厚みと総合バランスでSilica117をわずかに上に置きました。</p>
+  </div>
+</section>
+
+<!-- Footer -->
+<footer>
+  <p>シリカ水 比較ガイド — 2026年4月27日調査時点のデータに基づく</p>
+</footer>
+
+<script>
+// Bubbles
+const bubblesEl = document.getElementById('bubbles');
+for (let i = 0; i < 18; i++) {
+  const b = document.createElement('div');
+  b.className = 'bubble';
+  const size = 8 + Math.random() * 40;
+  b.style.width = size + 'px';
+  b.style.height = size + 'px';
+  b.style.left = Math.random() * 100 + '%';
+  b.style.animationDuration = (8 + Math.random() * 14) + 's';
+  b.style.animationDelay = Math.random() * 10 + 's';
+  bubblesEl.appendChild(b);
+}
+
+// Nav scroll
+const nav = document.getElementById('mainNav');
+window.addEventListener('scroll', () => {
+  nav.classList.toggle('scrolled', window.scrollY > 60);
+});
+
+// Scroll reveal
+const reveals = document.querySelectorAll('.reveal');
+const observer = new IntersectionObserver((entries) => {
+  entries.forEach(e => {
+    if (e.isIntersecting) {
+      e.target.classList.add('visible');
+      observer.unobserve(e.target);
+    }
+  });
+}, { threshold: 0.1, rootMargin: '0px 0px -40px 0px' });
+reveals.forEach(el => observer.observe(el));
+
+// Smooth scroll for nav links
+document.querySelectorAll('a[href^="#"]').forEach(a => {
+  a.addEventListener('click', e => {
+    e.preventDefault();
+    const t = document.querySelector(a.getAttribute('href'));
+    if (t) t.scrollIntoView({ behavior: 'smooth', block: 'start' });
+  });
+});
+</script>
+
+</body>
+</html>
